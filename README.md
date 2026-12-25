@@ -10,7 +10,7 @@
 ![Java](https://img.shields.io/badge/Java-25-orange?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?logo=springboot&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-22-DD0031?logo=angular&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-19-4169E1?logo=postgresql&logoColor=white)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-3.0-85EA2D?logo=openapiinitiative&logoColor=black)
 
 </div>
@@ -51,7 +51,7 @@ flowchart LR
     end
     CORE["repo-governor-core<br/><i>rules · scoring · reporting</i>"]
     subgraph SaaS
-        API["repo-governor-server<br/><i>Spring Boot 4.1 · REST API</i>"]
+        API["repo-governor-server<br/><i>Spring Boot 4.2 · REST API</i>"]
         DB[("PostgreSQL<br/><i>Flyway migrations</i>")]
         WEB["repo-governor-web<br/><i>Angular 22 · Material · signals</i>"]
     end
@@ -69,7 +69,7 @@ flowchart LR
 |---|---|---|
 | [`repo-governor-core`](repo-governor-core) | Plain Java — **zero Spring** | Domain model, 24 scan rules, scoring engine, JSON/Markdown reporting |
 | [`repo-governor-cli`](repo-governor-cli) | Picocli | `init` · `scan` · `report` · `upload` · `rules list` |
-| [`repo-governor-server`](repo-governor-server) | Spring Boot 4.1 · PostgreSQL · Flyway | REST API, API-key auth, scan storage & diffing, dashboard aggregation |
+| [`repo-governor-server`](repo-governor-server) | Spring Boot 4.2 · PostgreSQL · Flyway | REST API, API-key auth, scan storage & diffing, dashboard aggregation |
 | [`repo-governor-web`](repo-governor-web) | Angular 22 · Material · signals | The SaaS dashboard |
 | [`repo-governor-contracts`](repo-governor-contracts) | OpenAPI 3 | Contract-first API definition, served at `/api/docs/openapi.yaml` |
 
