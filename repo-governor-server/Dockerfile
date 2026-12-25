@@ -1,5 +1,5 @@
 # Build from the repository root: docker build -f repo-governor-server/Dockerfile .
-FROM gradle:8.14-jdk21 AS build
+FROM gradle:9.9-jdk25 AS build
 WORKDIR /workspace
 COPY settings.gradle build.gradle ./
 COPY repo-governor-core repo-governor-core
@@ -8,7 +8,7 @@ COPY repo-governor-server repo-governor-server
 COPY repo-governor-contracts repo-governor-contracts
 RUN gradle :repo-governor-server:bootJar --no-daemon
 
-FROM eclipse-temurin:21-jre
+FROM eclipse-temurin:25-jre
 WORKDIR /app
 COPY --from=build /workspace/repo-governor-server/build/libs/*.jar app.jar
 EXPOSE 8080

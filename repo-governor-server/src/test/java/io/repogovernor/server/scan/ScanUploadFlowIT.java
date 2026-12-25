@@ -30,7 +30,7 @@ class ScanUploadFlowIT {
 
     @Container
     @ServiceConnection
-    static PostgreSQLContainer postgres = new PostgreSQLContainer("postgres:16-alpine");
+    static PostgreSQLContainer postgres = new PostgreSQLContainer("postgres:19-alpine");
 
     @LocalServerPort
     int port;
